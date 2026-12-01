@@ -7,11 +7,4 @@
   
 </div>
 
-<img
-  align="left"
-  src="https://www.readmecodegen.com/api/github-stats/svg?username=user93390&theme=radical&stars=false"
-  width="420"
-/>
-
 <p>This is my github profile that you'll see me use. Though I primarily use codeberg. I use this profile for contributing, research & sometimes mirroring my projects.</p>
-<br clear="left"/>
